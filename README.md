@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="GottenZZP — AI systems, quantitative research, and technical storytelling" />
+  <img src="./assets/profile-header.svg" width="100%" alt="GottenZZP — AI agent systems, multi-agent simulation, and technical storytelling" />
 </p>
 
 <p align="center">
