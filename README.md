@@ -69,7 +69,7 @@ Current engineering themes:
 <!--
 PROFILE OWNER CHECKLIST BEFORE PUBLISHING
 
-1. Create the public GottenZZP/GottenZZP profile repository.
+1. Keep the public GottenZZP/GottenZZP profile repository and its assets maintained.
 2. Do not feature an old repository merely to fill space.
 3. Link AISurlIsland only after its public edition passes FLAGSHIP_REPO_STANDARD.md.
 4. Add concise descriptions, topics, licenses, and social-preview images to featured repos.
