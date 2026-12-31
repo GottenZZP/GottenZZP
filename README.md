@@ -1,77 +1,55 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="GottenZZP — AI agent systems, multi-agent simulation, and technical storytelling" />
+  <img src="./assets/profile-header.svg" width="100%" alt="GottenZZP，B 站「算法魔法师」：AI Agent、开发者工具、动画讲 AI" />
 </p>
 
 <p align="center">
-  <a href="https://space.bilibili.com/383863169">Bilibili</a>
-  ·
-  <a href="https://blog.csdn.net/SPAN_ZP">Writing</a>
+  <a href="https://space.bilibili.com/3546972082408260">B 站 · 算法魔法师</a>
+  &nbsp;·&nbsp;
+  <a href="https://blog.csdn.net/SPAN_ZP">CSDN 博客</a>
 </p>
 
-<p align="center">
-  <strong>I build AI systems that move from evidence to execution.</strong><br />
-  Agent workflows · Multi-agent simulation · Developer tools · Visual technical education
-</p>
+你好，我是 GottenZZP，也是 B 站的「算法魔法师」。我主要做 AI Agent 和开发者工具，也用动画视频讲大模型和深度学习。
 
-## What I build
+*I build AI agents and developer tools, and make animated explainers in Chinese about LLMs and deep learning.*
 
-| AI systems | Simulation & evaluation | Technical storytelling |
-| --- | --- | --- |
-| Inspectable agent workflows with bounded tools, explicit state, and human approval gates. | Deterministic environments and reproducible evaluations for understanding what agents actually do. | Chinese technical explainers that turn difficult ML ideas into causal, visual stories. |
+## 代表项目
 
-## 🏝️ Flagship project — AI Survival Island
+### [续写 Xuxie](https://github.com/GottenZZP/obs_ai_autocompletion)
 
-<p align="center">
-  <img src="./assets/ai-survival-island.png" width="100%" alt="Top-down view of the AI Survival Island simulation" />
-</p>
+面向中文笔记的 Obsidian AI 续写插件：停下输入，光标后出现灰色建议，按 `Tab` 采纳。
 
-An in-browser multi-agent survival and social simulation where eight AI-driven residents perceive a limited world, form high-level intentions, remember experiences, and act under real survival constraints.
+<a href="https://github.com/GottenZZP/obs_ai_autocompletion">
+  <img src="https://raw.githubusercontent.com/GottenZZP/obs_ai_autocompletion/master/assets/demo.gif" width="100%" alt="演示：输入半句话后出现灰色续写建议，用快捷键切换候选，按 Tab 采纳" />
+</a>
 
-`TypeScript` · `Phaser 3` · `Vite` · `Gemini / Vertex AI`
+- 支持本地 Ollama、DeepSeek，以及其他 OpenAI-compatible 接口。
+- 可以续写句尾，也可以补全句子中间；能一次生成多个候选来回切换。
+- 输入法选词时不触发；继续打字会取消旧请求，过期的结果不会显示。
 
-```text
-local perception
-      ↓
-high-level AgentIntent
-      ↓
-World capability contract
-      ↓
-deterministic planner + validator
-      ↓
-EngineAction → receipt → memory
-```
+`TypeScript` · `CodeMirror 6` · `Obsidian API` &nbsp;|&nbsp; [下载最新版](https://github.com/GottenZZP/obs_ai_autocompletion/releases/latest) · [安装说明](https://github.com/GottenZZP/obs_ai_autocompletion#安装)
 
-The design keeps **World authority** separate from model reasoning: an agent may choose motives, priorities, and language, but it cannot invent capabilities, coordinates, resources, or outcomes. The engine remains responsible for pathfinding, action validation, time, survival, persistence, and the final state transition.
+### AI 荒岛生存（开发中，暂未开源）
 
-Current engineering themes:
+8 个由大模型驱动的居民在一座荒岛上生存、社交，并记住发生过的事。
 
-- bounded multi-agent decision scheduling and stale-response rejection;
-- spatial perception, private memory, relationships, agendas, and social sessions;
-- fixed-timestep simulation with seeded RuleBot regression paths;
-- save recovery, debug tooling, failure cases, and evidence-backed acceptance tests.
+<img src="./assets/ai-survival-island.png" width="60%" alt="AI 荒岛生存的岛屿俯视图：中央是营地，周围是树林、水塘和岩地" />
 
-> **Status:** active private development. A reproducible public-source edition and project README are being prepared before the repository is linked here.
+- **模型只决定“想做什么”**：居民根据看到的环境、记忆和人际关系提出意图。
+- **引擎决定“能不能做”**：寻路、资源、时间和结果都由确定性模拟计算，模型不能凭空改变世界。
+- **便于排查**：不接大模型、用规则角色运行时，固定随机种子就能重跑出同样的过程。
 
-## Now
+`Godot` · `C#` · `Gemini / DeepSeek` &nbsp;|&nbsp; 最初是 TypeScript + Phaser 3 网页版，上图为网页版画面。
 
-- Building reliable AI-agent workflows that keep decisions traceable.
-- Preparing AI Survival Island for a reproducible public release.
-- Making Chinese videos about AI, deep learning, and the engineering behind them.
+### 小工具
 
-## How I work
+- [zsh_history_autosave](https://github.com/GottenZZP/zsh_history_autosave)：自动备份和恢复 Zsh 历史记录，支持 macOS 和 Linux。
 
-`evidence before claims` · `source-preserving deliverables` · `human approval for consequential actions`
+## 视频
 
-<p align="center">
-  <sub>Build it. Test it. Explain it clearly.</sub>
-</p>
+| 主题 | 可以从这几期看起 |
+| --- | --- |
+| 大模型技术迭代史 | [激活函数](https://www.bilibili.com/video/BV1yGMc6aEU6) · [位置编码](https://www.bilibili.com/video/BV113Kp6RECF) · [损失函数](https://www.bilibili.com/video/BV1Zmy6zBETk) · [优化器](https://www.bilibili.com/video/BV1BByszbEwV) |
+| 注意力机制 | [注意力机制入门](https://www.bilibili.com/video/BV1jT1jBQE8j) · [MHA、MQA、GQA 的区别](https://www.bilibili.com/video/BV1xVwezbEZj) |
+| AI 智能体 | [6 分钟看懂 MCP](https://www.bilibili.com/video/BV1nexCzMERn) |
 
-<!--
-PROFILE OWNER CHECKLIST BEFORE PUBLISHING
-
-1. Keep the public GottenZZP/GottenZZP profile repository and its assets maintained.
-2. Do not feature an old repository merely to fill space.
-3. Link AISurlIsland only after its public edition passes FLAGSHIP_REPO_STANDARD.md.
-4. Add concise descriptions, topics, licenses, and social-preview images to featured repos.
-5. Pin the same repositories on the profile so the README and native GitHub cards agree.
--->
+视频配套代码还在整理，公开后会列在这里。
