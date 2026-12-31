@@ -52,4 +52,6 @@
 | 注意力机制 | [注意力机制入门](https://www.bilibili.com/video/BV1jT1jBQE8j) · [MHA、MQA、GQA 的区别](https://www.bilibili.com/video/BV1xVwezbEZj) |
 | AI 智能体 | [6 分钟看懂 MCP](https://www.bilibili.com/video/BV1nexCzMERn) |
 
-视频配套代码还在整理，公开后会列在这里。
+视频配套代码：
+
+- [simple_llm](https://github.com/GottenZZP/simple_llm)：用不到 150 行 PyTorch 代码，从零训练一个 Transformer 语言模型，适合初学者。
